@@ -26,7 +26,7 @@ The benefits of this solution are that it's not distribution-specific and also y
 
 `SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="xx:xx:xx:xx:xx:xx", ATTR{type}=="1", KERNEL=="wlan*", NAME="white", ENV{NM_UNMANAGED}="1"`
 
-Where you should replace xx:xx:xx:xx:xx:xx with the default MAC address of your card.
+Where you should replace xx:xx:xx:xx:xx:xx with the permanent MAC address of your card.
 You can find it either by using ethtool:
 
 `root@zero:# ethtool -P wlan0`
