@@ -125,7 +125,7 @@ You can also change the value of NAME to whatever you want your interface. If yo
 
 1. Check the current status of the device:
 
-`root@zeroh:# nmcli d`
+`root@zero:# nmcli d`
 
 `DEVICE  TYPE      STATE         CONNECTION `
 
@@ -135,14 +135,14 @@ You can also change the value of NAME to whatever you want your interface. If yo
 
 `lo      loopback  unmanaged     --         `
 
-`root@zeroh:# `
+`root@zero:# `
 
 
 2. Set it to non-managed state:
 
-`root@zeroh:#  nmcli dev set wlan0 managed no`
+`root@zero:#  nmcli dev set wlan0 managed no`
 
-`root@zeroh:# `
+`root@zero:# `
 
 3. Confirm that the change has been applied:
 
